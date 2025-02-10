@@ -14,5 +14,5 @@ https://docs.sqlalchemy.org/en/20/orm/quickstart.html
 https://marshmallow-sqlalchemy.readthedocs.io/en/latest/
 
 # Database
-- Flask-migrate
-https://flask-migrate.readthedocs.io/en/latest/
+- sqlite3
+[sqlite3](https://docs.python.org/3/library/sqlite3.html)
