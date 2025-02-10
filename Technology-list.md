@@ -9,3 +9,6 @@ https://flask.palletsprojects.com/en/stable/
 - SQLAlchemy
 https://docs.sqlalchemy.org/en/20/
 https://docs.sqlalchemy.org/en/20/orm/quickstart.html
+
+- marshmallow for sqla
+https://marshmallow-sqlalchemy.readthedocs.io/en/latest/
