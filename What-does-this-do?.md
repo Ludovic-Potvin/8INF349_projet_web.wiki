@@ -9,11 +9,11 @@ Everything related to setting up the environment to make the app work.
 **Role:** List the project dependencies
 **Description:** Contain the name of all the necessary library to launch the project. When generating the python environment, the `Setup.bat` will read this file and pip install each library.
 
-## Setup.bat
+## setup.bat
 **Role:** Setup the project environment
 **Description:** The script that create the virtual environment. Its job is to create the `venv` folder and setup all the right dependencies.
 
-## Venv
+## venv
 **Role:** The python virtual environment
 **Description:** Contain all the python complicated stuff. Just assume you need it in order for the project to work.
 > **_IMPORTANT:_** This needs to be pointed toward in your run config, like this:
