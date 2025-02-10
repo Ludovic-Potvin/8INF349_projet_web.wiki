@@ -10,9 +10,11 @@ https://flask.palletsprojects.com/en/stable/
 https://docs.sqlalchemy.org/en/20/
 https://docs.sqlalchemy.org/en/20/orm/quickstart.html
 
-- marshmallow for sqla
-https://marshmallow-sqlalchemy.readthedocs.io/en/latest/
-
 # Database
 - sqlite3
 [sqlite3](https://docs.python.org/3/library/sqlite3.html)
+
+# Faire valider au prof
+- marshmallow for sqla
+https://marshmallow-sqlalchemy.readthedocs.io/en/latest/
+
