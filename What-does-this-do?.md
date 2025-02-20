@@ -30,4 +30,5 @@ Everything related to setting up the environment to make the app work.
 [How To Convert Python Dictionary To JSON?](https://www.geeksforgeeks.org/how-to-convert-python-dictionary-to-json/)
 
 [Python one-line "for" expression [duplicate]](https://stackoverflow.com/questions/1545050/python-one-line-for-expression)
+
 [Python Pretty Print JSON](https://www.digitalocean.com/community/tutorials/python-pretty-print-json)
