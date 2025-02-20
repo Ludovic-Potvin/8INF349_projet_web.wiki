@@ -23,8 +23,7 @@ Everything related to setting up the environment to make the app work.
 **Role:** The python virtual environment
 **Description:** Contain all the source used to create the code
 [How to serialize SqlAlchemy result to JSON?](https://stackoverflow.com/questions/5022066/how-to-serialize-sqlalchemy-result-to-json)
-https://stackoverflow.com/questions/5022066/how-to-serialize-sqlalchemy-result-to-json
-https://www.geeksforgeeks.org/python-convert-a-list-to-dictionary/
+[Convert a List to Dictionary Python](https://www.geeksforgeeks.org/python-convert-a-list-to-dictionary/)
 https://www.geeksforgeeks.org/how-to-convert-python-dictionary-to-json/
 https://stackoverflow.com/questions/1545050/python-one-line-for-expression
 https://www.digitalocean.com/community/tutorials/python-pretty-print-json
