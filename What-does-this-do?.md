@@ -19,11 +19,10 @@ Everything related to setting up the environment to make the app work.
 > **_IMPORTANT:_** This needs to be pointed toward in your run config, like this:
 ![image](https://github.com/user-attachments/assets/73c703b9-f9e8-46e9-b0f2-fce2a9b68574)
 
----
-
 ## database.py
 **Role:** The python virtual environment
 **Description:** Contain all the source used to create the code
+[How to serialize SqlAlchemy result to JSON?](https://stackoverflow.com/questions/5022066/how-to-serialize-sqlalchemy-result-to-json)
 https://stackoverflow.com/questions/5022066/how-to-serialize-sqlalchemy-result-to-json
 https://www.geeksforgeeks.org/python-convert-a-list-to-dictionary/
 https://www.geeksforgeeks.org/how-to-convert-python-dictionary-to-json/
